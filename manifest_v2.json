@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "io.github.luckywszl.ysyyard",
+    "restype": "quick_app",
+    "name": "犹格索托斯的庭院",
+    "description": "《犹格索托斯的庭院》非官方同人穿戴端移植版：完整收录 354 章主支线剧情、48 周旅社模拟经营、炼金探索扫雷与 40 张渐进 CG，内置防崩坏双备份与跨端续玩支持。\n注意:测试环境为电脑版的虚拟机，以及一个实体的小米手环 10 Pro，尚未在小米手环 9 Pro 上测试",
+    "preview": [
+      "media/preview_01_hub.png",
+      "media/preview_02_hotel.png",
+      "media/preview_03_alchemy.png",
+      "media/preview_04_cave.png",
+      "media/preview_05_story.png",
+      "media/preview_06_sync.png",
+      "media/preview_07_disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "Lucky9077",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "个人网站",
+      "url": "https://www.luckywszl.top",
+      "icon": "code"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
