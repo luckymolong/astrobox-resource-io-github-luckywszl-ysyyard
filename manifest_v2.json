@@ -88,6 +88,14 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "plugin",
+          "id": "犹格索托斯的庭院·存档守护同步"
+        }
+      ]
+    }
   }
 }
