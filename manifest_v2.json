@@ -12,7 +12,8 @@
       "media/preview_05_story.png",
       "media/preview_06_sync.png",
       "media/preview_07_disclaimer.png",
-      "media/multi_device_showcase.webp"
+      "media/preview_08_oracle.png",
+      "media/preview_09_shop.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webp",
@@ -28,63 +29,73 @@
       "title": "个人网站",
       "url": "https://www.luckywszl.top",
       "icon": "code"
+    },
+    {
+      "title": "同步器及相关资源下载",
+      "url": "https://www.luckywszl.top/wp",
+      "icon": "download"
+    },
+    {
+      "title": "Bug 及意见反馈",
+      "url": "https://www.luckywszl.top/ly",
+      "icon": "dev-to-logo"
     }
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmb9p": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmrw5": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmrw5xring": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmrw6": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmws3": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmws4xring": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmws441": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmws4": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmws541": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     },
     "xmws5": {
-      "version": "1.1.8",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.8.rpk",
-      "versionCode": 11
+      "version": "1.1.9",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
+      "versionCode": 12
     }
   },
   "ext": {
