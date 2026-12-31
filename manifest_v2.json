@@ -43,59 +43,70 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmb9p": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmrw5": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmrw5xring": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmrw6": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmws3": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmws4xring": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmws441": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmws4": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmws541": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     },
     "xmws5": {
-      "version": "1.1.9",
-      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.9.rpk",
-      "versionCode": 12
+      "version": "1.1.11",
+      "file_name": "downloads/io.github.luckywszl.ysyyard.release.1.1.11.rpk",
+      "versionCode": 14,
+      "sha256": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     }
   },
   "ext": {
@@ -107,6 +118,19 @@
           "id": "犹格索托斯的庭院·存档守护同步"
         }
       ]
+    },
+    "resourceCryptoV2": {
+      "xmb10p": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmb9p": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmrw5": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmrw5xring": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmrw6": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmws3": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmws4xring": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmws441": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmws4": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmws541": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619",
+      "xmws5": "26fe748283dcdfd43ca7b0e2be994dab102bac55071ae0a4006a90b3b2ff7619"
     }
   }
 }
